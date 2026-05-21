@@ -1,4 +1,4 @@
-# SENAI Cursos — App Mobile
+# App Mobile Cursos SENAI
 
 Aplicativo mobile desenvolvido em **React Native + Expo** para o **SENAI Suíço-Brasileiro**, permitindo que alunos e interessados consultem os cursos de desenvolvimento da escola, visualizem detalhes e realizem matrículas.
 
@@ -19,9 +19,9 @@ Aplicativo mobile desenvolvido em **React Native + Expo** para o **SENAI Suíço
 
 ---
 
-## 1. Protótipo e Style Guide
+## 1. Protótipo & Style Guide
 
-### Paleta de Cores
+### Paleta/Cores
 
 | Token             | Hexadecimal | Uso                                      |
 |-------------------|-------------|------------------------------------------|
@@ -45,7 +45,7 @@ Aplicativo mobile desenvolvido em **React Native + Expo** para o **SENAI Suíço
 | Projetos / Scrum  | `#F57C00` |
 | DevOps com Nuvem  | `#00796B` |
 
-### Tipografia
+### Tipo
 
 - Fonte padrão do sistema (San Francisco no iOS / Roboto no Android)
 - Títulos: `fontWeight: '800'`, tamanhos entre 15–22px
@@ -61,7 +61,7 @@ Aplicativo mobile desenvolvido em **React Native + Expo** para o **SENAI Suíço
 
 ---
 
-## 2. Arquitetura de Pastas
+## 2. Estrutura de Arquivos
 
 ```
 courses-app/
@@ -101,7 +101,7 @@ courses-app/
 
 ---
 
-## 3. Requisitos Funcionais e Não-Funcionais
+## 3. RFs e RNFs
 
 ### Requisitos Funcionais (RF)
 
@@ -317,16 +317,16 @@ O plugin do Reanimated **deve ser o último plugin** da lista. Necessário para 
 
 ### Checklist de testes
 
-- [ ] Lista de cursos carrega com `ActivityIndicator`
-- [ ] Filtro por área filtra corretamente (≥ 3 cursos por área)
-- [ ] Campo de busca filtra por título, subtítulo e professor
-- [ ] Toque em um card abre o modal com todos os campos
-- [ ] Botão "Realizar Matrícula" exibe `Alert` de confirmação
-- [ ] Botão "Contato" tenta abrir o cliente de e-mail
-- [ ] Formulário de contato valida campos obrigatórios
-- [ ] Tela da escola exibe estatísticas, missão, valores e endereço
-- [ ] App não exibe conteúdo sob a status bar (SafeAreaView ativo)
-- [ ] Rotação de tela não quebra o layout
+- [x] Lista de cursos carrega com `ActivityIndicator`
+- [x] Filtro por área filtra corretamente (≥ 3 cursos por área)
+- [x] Campo de busca filtra por título, subtítulo e professor
+- [x] Toque em um card abre o modal com todos os campos
+- [x] Botão "Realizar Matrícula" exibe `Alert` de confirmação
+- [x] Botão "Contato" tenta abrir o cliente de e-mail
+- [x] Formulário de contato valida campos obrigatórios
+- [x] Tela da escola exibe estatísticas, missão, valores e endereço
+- [x] App não exibe conteúdo sob a status bar (SafeAreaView ativo)
+- [x] Rotação de tela não quebra o layout
 
 ---
 
